@@ -26,7 +26,7 @@ A complete Linux command reference for beginners, System Administrators, Cloud E
 | `dirname /path/file` | Display parent directory of a path. |
 | `basename /path/file` | Display filename from a path. |
 
-## 2. Files & Directories Commands
+## 2. Files & Directories Commands-20
 
 | Command | Description |
 |---|---|
