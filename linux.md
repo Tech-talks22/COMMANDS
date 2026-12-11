@@ -4,7 +4,7 @@ A complete Linux command reference for beginners, System Administrators, Cloud E
 
 ---
 
-## 1. Navigation Commands
+## 1. Navigation Commands -17
 
 | Command | Description |
 |---|---|
