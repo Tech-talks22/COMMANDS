@@ -51,7 +51,7 @@ A complete Linux command reference for beginners, System Administrators, Cloud E
 | `split -l 100 file.txt` | Split a file into chunks of 100 lines. |
 | `shred -u file.txt` | Attempt to overwrite and remove a file. |
 
-## 3. Viewing Files Commands
+## 3. Viewing Files Commands-20
 
 | Command | Description |
 |---|---|
@@ -76,7 +76,7 @@ A complete Linux command reference for beginners, System Administrators, Cloud E
 | `diff file1 file2` | Compare two files line by line. |
 | `tee output.txt` | Write command output to a file and terminal. |
 
-## 4. Search Commands
+## 4. Search Commands-21
 
 | Command | Description |
 |---|---|
@@ -102,7 +102,7 @@ A complete Linux command reference for beginners, System Administrators, Cloud E
 | `whereis nginx` | Locate binary, source and manual files. |
 | `xargs` | Build command arguments from standard input. |
 
-## 5. Permissions Commands
+## 5. Permissions Commands-20
 
 | Command | Description |
 |---|---|
@@ -127,7 +127,7 @@ A complete Linux command reference for beginners, System Administrators, Cloud E
 | `setfacl -x u:user file` | Remove a user's ACL entry. |
 | `sudo command` | Execute a command with elevated privileges. |
 
-## 6. System Information Commands
+## 6. System Information Commands-25
 
 | Command | Description |
 |---|---|
@@ -157,7 +157,7 @@ A complete Linux command reference for beginners, System Administrators, Cloud E
 | `journalctl -b` | Display logs from current boot. |
 | `vmstat 1` | Display system memory and process statistics every second. |
 
-## 7. Process Management Commands
+## 7. Process Management Commands-22
 
 | Command | Description |
 |---|---|
@@ -184,7 +184,7 @@ A complete Linux command reference for beginners, System Administrators, Cloud E
 | `lsof -i :8080` | Identify processes using port 8080. |
 | `free -h` | Check available system memory. |
 
-## 8. Networking Commands
+## 8. Networking Commands-25
 
 | Command | Description |
 |---|---|
@@ -214,7 +214,7 @@ A complete Linux command reference for beginners, System Administrators, Cloud E
 | `rsync -av source/ dest/` | Synchronize files and directories. |
 | `tcpdump -i eth0` | Capture network packets on an interface. |
 
-## 9. Archiving & Compression Commands
+## 9. Archiving & Compression Commands-16
 
 | Command | Description |
 |---|---|
@@ -235,7 +235,7 @@ A complete Linux command reference for beginners, System Administrators, Cloud E
 | `xz file` | Compress a file using xz. |
 | `unxz file.xz` | Decompress an xz file. |
 
-## 10. Users & Groups Commands
+## 10. Users & Groups Commands-21
 
 | Command | Description |
 |---|---|
@@ -263,7 +263,7 @@ A complete Linux command reference for beginners, System Administrators, Cloud E
 
 ## 11. Package Management Commands
 
-### A. APT – Ubuntu / Debian
+### A. APT – Ubuntu / Debian-10
 
 | Command | Description |
 |---|---|
@@ -278,7 +278,7 @@ A complete Linux command reference for beginners, System Administrators, Cloud E
 | `dpkg -l` | List installed Debian packages. |
 | `dpkg -i package.deb` | Install a local Debian package. |
 
-### B. DNF / YUM – RHEL / Fedora
+### B. DNF / YUM – RHEL / Fedora-11
 
 | Command | Description |
 |---|---|
@@ -294,7 +294,7 @@ A complete Linux command reference for beginners, System Administrators, Cloud E
 | `rpm -qa` | List installed RPM packages. |
 | `rpm -ivh package.rpm` | Install a local RPM package. |
 
-### C. Snap Package Manager
+### C. Snap Package Manager-5
 
 | Command | Description |
 |---|---|
@@ -304,7 +304,7 @@ A complete Linux command reference for beginners, System Administrators, Cloud E
 | `sudo snap refresh` | Update Snap packages. |
 | `snap info package` | Display Snap package information. |
 
-## 12. Other Useful Commands
+## 12. Other Useful Commands-38
 
 | Command | Description |
 |---|---|
